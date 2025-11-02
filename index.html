@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Roast & Bloom — Coffee Shop</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">R&B</div>
+        <div>
+          <h1>Roast & Bloom</h1>
+          <div class="muted" style="font-size:13px">Handcrafted coffee • Fresh pastries</div>
+        </div>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <a class="cta" href="#contact">Order Online</a>
+    </header>
+
+    <section class="hero">
+      <div class="hero-left">
+        <h2>Wake up to better coffee.</h2>
+        <p>Single-origin beans, slow-roasted in small batches. Cozy space, friendly faces, and pastries made every morning.</p>
+        <div class="buttons">
+          <a class="btn-outline" href="#menu">See Menu</a>
+          <a class="cta" href="#contact">Book a Table</a>
+        </div>
+
+        <div class="tags">
+          <div class="tag">Cold Brew</div>
+          <div class="tag">Latte Art</div>
+          <div class="tag">Vegan Options</div>
+        </div>
+      </div>
+
+      <div class="hero-right card">
+        <div class="coffee-img">Beautiful coffee — replace with your photo</div>
+        <div style="display:flex;gap:12px;margin-top:12px;align-items:center">
+          <div style="flex:1">
+            <div style="font-weight:700">Today's Special</div>
+            <div class="muted" style="font-size:13px">Honey Cinnamon Latte • Limited</div>
+          </div>
+          <div style="font-weight:700;color:var(--accent-2)">₹199</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="menu">
+      <h3 style="margin-top:36px">Our Menu</h3>
+      <div class="menu">
+        <div class="card menu-item">
+          <div class="menu-thumb">ESP</div>
+          <div>
+            <div style="font-weight:700">Espresso</div>
+            <div class="muted" style="font-size:13px">Intense & concentrated</div>
+          </div>
+          <div class="price">₹89</div>
+        </div>
+
+        <div class="card menu-item">
+          <div class="menu-thumb">LAT</div>
+          <div>
+            <div style="font-weight:700">Caffe Latte</div>
+            <div class="muted" style="font-size:13px">Steamed milk, silky foam</div>
+          </div>
+          <div class="price">₹149</div>
+        </div>
+
+        <div class="card menu-item">
+          <div class="menu-thumb">CB</div>
+          <div>
+            <div style="font-weight:700">Cold Brew</div>
+            <div class="muted" style="font-size:13px">Slow steeped for 16 hrs</div>
+          </div>
+          <div class="price">₹169</div>
+        </div>
+
+        <div class="card menu-item">
+          <div class="menu-thumb">AM</div>
+          <div>
+            <div style="font-weight:700">Americano</div>
+            <div class="muted" style="font-size:13px">Espresso + hot water</div>
+          </div>
+          <div class="price">₹119</div>
+        </div>
+
+        <div class="card menu-item">
+          <div class="menu-thumb">CAP</div>
+          <div>
+            <div style="font-weight:700">Cappuccino</div>
+            <div class="muted" style="font-size:13px">Foamy & balanced</div>
+          </div>
+          <div class="price">₹159</div>
+        </div>
+
+        <div class="card menu-item">
+          <div class="menu-thumb">TEA</div>
+          <div>
+            <div style="font-weight:700">Chai Latte</div>
+            <div class="muted" style="font-size:13px">Masala & warming</div>
+          </div>
+          <div class="price">₹129</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="split">
+      <div class="about card" id="about">
+        <h4>About Roast & Bloom</h4>
+        <p>Founded in 2023, Roast & Bloom brings carefully sourced beans and a slow-roast approach to our neighbourhood. We focus on sustainability, fair pricing for farmers, and creating a relaxed place to meet friends or catch up on work.</p>
+        <p class="muted" style="font-size:13px">Open daily: 7:30am — 8:30pm</p>
+      </div>
+
+      <div class="card" id="contact">
+        <h4>Contact & Booking</h4>
+        <form onsubmit="event.preventDefault();alert('Thanks — demo form. Replace with your backend.')">
+          <label>Name</label>
+          <input type="text" placeholder="Your name" required />
+          <label>Email</label>
+          <input type="email" placeholder="you@email.com" required />
+          <label>Message / Booking details</label>
+          <textarea rows="4" placeholder="When would you like to come?" required></textarea>
+          <button class="submit">Send Message</button>
+        </form>
+        <div style="margin-top:12px;font-size:13px;color:var(--muted)">
+          Phone: +91 99999 99999<br>
+          Address: 12 Bean Lane, Your City
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div>© <strong>Roast & Bloom</strong> — Crafted with care • Follow us @roastandbloom</div>
+    </footer>
+  </div>
+</body>
+</html>

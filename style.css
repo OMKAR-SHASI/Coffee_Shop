@@ -1,0 +1,238 @@
+:root {
+  --bg:#FBF8F3;
+  --accent:#6B3E26;
+  --accent-2:#C99A6B;
+  --muted:#7A7A7A;
+  --card:#fff;
+  --radius:16px;
+  font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: #222;
+  line-height: 1.45;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 28px;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.logo {
+  width: 56px;
+  height: 56px;
+  border-radius: 14px;
+  background: linear-gradient(135deg, var(--accent), var(--accent-2));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-weight: 700;
+  font-family: "Playfair Display", serif;
+}
+
+.brand h1 {
+  margin: 0;
+  font-size: 20px;
+}
+
+nav ul {
+  display: flex;
+  gap: 18px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+nav a {
+  color: var(--muted);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.cta {
+  background: var(--accent);
+  color: #fff;
+  padding: 10px 16px;
+  border-radius: 12px;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+/* Hero */
+.hero {
+  display: grid;
+  grid-template-columns: 1fr 420px;
+  gap: 32px;
+  align-items: center;
+  margin-top: 28px;
+}
+
+.hero-left h2 {
+  font-family: "Playfair Display", serif;
+  font-size: 44px;
+  margin: 0 0 12px;
+}
+
+.hero-left p {
+  color: var(--muted);
+  margin: 0 0 18px;
+}
+
+.buttons {
+  display: flex;
+  gap: 12px;
+}
+
+.btn-outline {
+  padding: 10px 14px;
+  border-radius: 12px;
+  border: 2px solid var(--accent);
+  background: transparent;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.card {
+  background: var(--card);
+  border-radius: var(--radius);
+  box-shadow: 0 6px 20px rgba(34,34,34,0.06);
+  padding: 18px;
+}
+
+.hero-right {
+  padding: 0;
+}
+
+.coffee-img {
+  height: 320px;
+  border-radius: 12px;
+  background: linear-gradient(180deg,#f5e9df,#fff);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--accent);
+  font-weight: 700;
+  font-size: 18px;
+}
+
+/* Menu grid */
+.menu {
+  margin-top: 36px;
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 18px;
+}
+
+.menu-item {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.menu-thumb {
+  width: 72px;
+  height: 72px;
+  border-radius: 12px;
+  flex-shrink: 0;
+  background: linear-gradient(135deg,#efe1d6,#fff);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  color: var(--accent);
+}
+
+.price {
+  margin-left: auto;
+  font-weight: 700;
+}
+
+/* About + contact */
+.split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+  margin-top: 36px;
+}
+
+.about p {
+  color: var(--muted);
+}
+
+footer {
+  margin-top: 36px;
+  padding: 28px 0;
+  color: var(--muted);
+  text-align: center;
+}
+
+/* Responsive */
+@media (max-width:980px) {
+  .hero { grid-template-columns: 1fr; }
+  .menu { grid-template-columns: repeat(2,1fr); }
+  .split { grid-template-columns: 1fr; }
+}
+
+@media (max-width:600px) {
+  .menu { grid-template-columns: 1fr; }
+  header { flex-direction: column; align-items: flex-start; }
+  .brand h1 { font-size: 18px; }
+  .hero-left h2 { font-size: 30px; }
+  .coffee-img { height: 220px; }
+}
+
+/* Utilities */
+.muted { color: var(--muted); }
+
+.tags {
+  display: flex;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.tag {
+  background: #fff;
+  padding: 6px 10px;
+  border-radius: 999px;
+  border: 1px solid rgba(0,0,0,0.04);
+  font-weight: 600;
+}
+
+input, textarea, button { font-family: inherit; }
+
+form input, form textarea {
+  width: 100%;
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid #eee;
+  margin-top: 8px;
+}
+
+.submit {
+  background: var(--accent);
+  color: #fff;
+  padding: 10px 14px;
+  border-radius: 10px;
+  border: none;
+  margin-top: 10px;
+  font-weight: 700;
+}
